@@ -1,4 +1,4 @@
-# writ
+# Writ
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,170 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-writ is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://withwrit.com/
+Writ is permissions infrastructure for AI agents. Its scanner (pywrit on PyPI, writ-scan on npm, or a standalone binary) inspects Python, TypeScript, JavaScript and Go agent code, finds the writes an agent can make - refunds, permission changes, emails, deletes - and puts a gate in front of each one that returns ALLOW or DENY before the action runs, with every decision recorded in a tamper-evident audit log. Writ offers a hosted API, an MCP server, a GitHub App and an embeddable approval product for platforms.
+
+**Areas:** Company · AI Agents · Authorization · Permissions · Audit Log · MCP · Developer Tools · Security
+
+## Writ on APIs.io
+
+Everything profiled for Writ is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/withwrit-com/](https://apis.io/providers/withwrit-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Writ Account API](https://apis.io/apis/withwrit-com/withwrit-com-account-api/) — Key issuance, invites, and tenant identity.
+- [Writ Agent API](https://apis.io/apis/withwrit-com/withwrit-com-agent-api/) — The portal agent. A conversational shell over the tenant's own management APIs. Every mutating tool call is checked against the tenant's policy under…
+- [Writ Badge API](https://apis.io/apis/withwrit-com/withwrit-com-badge-api/) — The dynamic README badge — prove your agent's writes are gated.
+- [Writ Checks API](https://apis.io/apis/withwrit-com/withwrit-com-checks-api/) — The point-of-action decision — the core of Writ.
+- [Writ Custom Verbs API](https://apis.io/apis/withwrit-com/withwrit-com-customverbs-api/) — Tenant-specific verbs — the tenant's own domain language for policies and checks.
+- [Writ Enforcement API](https://apis.io/apis/withwrit-com/withwrit-com-enforcement-api/) — Credential vault, gated execution leases, and CI attestation manifests.
+- [Writ Git Hub App API](https://apis.io/apis/withwrit-com/withwrit-com-githubapp-api/) — Install the Writ GitHub App on selected repositories. The app scans every push and pull request for ungated write-sites, posts a neutral check run, and…
+- [Writ Grants And Approvals API](https://apis.io/apis/withwrit-com/withwrit-com-grantsandapprovals-api/) — Human sponsor approvals and the kill switch. Sponsor-token auth; the agent API key is not accepted. Over MCP these tools register only in a separate…
+- [Writ Policy API](https://apis.io/apis/withwrit-com/withwrit-com-policy-api/) — Read and update the tenant's verb policy — the tenant default plus per-environment (dev, staging, prod) overrides. Policy mutation is admin-only; agent…
+- [Writ Principals API](https://apis.io/apis/withwrit-com/withwrit-com-principals-api/) — The tenant's identity directory — the teams, services, and agents API keys are issued to.
+- [Writ Audit Log API](https://apis.io/apis/withwrit-com/withwrit-com-audit-log-api/) — Receipts — reading, streaming, and verifying the tamper-evident chain.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Withwrit Com Webhooks](https://apis.io/asyncapis/withwrit-com/withwrit-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Writ Agentic Access](https://apis.io/agentic-access/withwrit-com/withwrit-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Agent_approveAPendingAgentAction_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-agent-approve-apending-agent-action-response-200/)
+- [Agent_sendAMessageToThePortalAgent_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-agent-send-amessage-to-the-portal-agent-response-200/)
+- [Enforcement_getTheLatestManifestAndDriftForARepo_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-enforcement-get-the-latest-manifest-and-drift-for-arepo-response-200/)
+- [GitHub App_listGitHubInstallationsForTheTenant_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-git-hub-app-list-git-hub-installations-for-the-tenant-response-200/)
+- [V1AgentActionsActionIdApprovePostRequestBodyContentApplicationJsonSchemaParams](https://apis.io/schemas/withwrit-com/withwrit-com-v1-agent-actions-action-id-approve-post-request-body-content-application-json-schema-params/)
+- [V1ManifestsPostRequestBodyContentApplicationJsonSchemaManifest](https://apis.io/schemas/withwrit-com/withwrit-com-v1-manifests-post-request-body-content-application-json-schema-manifest/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Withwrit Com Context](https://apis.io/jsonld/withwrit-com/withwrit-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Writ Openapi Overlay](https://apis.io/overlays/withwrit-com/withwrit-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Writ API Rules](https://apis.io/rules/withwrit-com/withwrit-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Writ Authentication](https://apis.io/security/withwrit-com/withwrit-com-authentication/)
+- [Writ Domain Security](https://apis.io/security/withwrit-com/withwrit-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Writ Plans Pricing](https://apis.io/plans/withwrit-com/withwrit-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Writ Rate Limits](https://apis.io/rate-limits/withwrit-com/withwrit-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://withwrit.com/)
+- [Documentation](https://docs.withwrit.com/)
+- [Getting started](https://docs.withwrit.com/quickstart)
+- [API reference](https://docs.withwrit.com/api-reference)
+- [Pricing](https://withwrit.com/#pricing)
+- [Terms of service](https://withwrit.com/terms)
+- [Privacy policy](https://withwrit.com/privacy)
+- [GitHub](https://github.com/withwrit)
+
+## API Evangelist rating
+
+**Kin Score 69.7** — exemplar · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 70.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 54.3 |
+| Developer ergonomics | 69.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 60.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/withwrit-com/](https://apis.io/providers/withwrit-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Writ: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/withwrit-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
