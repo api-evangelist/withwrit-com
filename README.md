@@ -72,19 +72,22 @@ Writ is permissions infrastructure for AI agents. Its scanner (pywrit on PyPI, w
 
 Everything profiled for Writ is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/withwrit-com/](https://apis.io/providers/withwrit-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (14)
 
 - [Writ Account API](https://apis.io/apis/withwrit-com/withwrit-com-account-api/) — Key issuance, invites, and tenant identity.
 - [Writ Agent API](https://apis.io/apis/withwrit-com/withwrit-com-agent-api/) — The portal agent. A conversational shell over the tenant's own management APIs. Every mutating tool call is checked against the tenant's policy under…
+- [Writ Audit log API](https://apis.io/apis/withwrit-com/withwrit-com-audit-log-api/) — Receipts — reading, streaming, and verifying the tamper-evident chain.
 - [Writ Badge API](https://apis.io/apis/withwrit-com/withwrit-com-badge-api/) — The dynamic README badge — prove your agent's writes are gated.
 - [Writ Checks API](https://apis.io/apis/withwrit-com/withwrit-com-checks-api/) — The point-of-action decision — the core of Writ.
+- [Writ Custom verbs API](https://apis.io/apis/withwrit-com/withwrit-com-custom-verbs-api/) — Tenant-specific verbs — the tenant's own domain language for policies and checks.
 - [Writ Custom Verbs API](https://apis.io/apis/withwrit-com/withwrit-com-customverbs-api/) — Tenant-specific verbs — the tenant's own domain language for policies and checks.
 - [Writ Enforcement API](https://apis.io/apis/withwrit-com/withwrit-com-enforcement-api/) — Credential vault, gated execution leases, and CI attestation manifests.
+- [Writ GitHub App API](https://apis.io/apis/withwrit-com/withwrit-com-github-app-api/) — Install the Writ GitHub App on selected repositories. The app scans every push and pull request for ungated write-sites, posts a neutral check run, and…
 - [Writ Git Hub App API](https://apis.io/apis/withwrit-com/withwrit-com-githubapp-api/) — Install the Writ GitHub App on selected repositories. The app scans every push and pull request for ungated write-sites, posts a neutral check run, and…
+- [Writ Grants and approvals API](https://apis.io/apis/withwrit-com/withwrit-com-grants-and-approvals-api/) — Human sponsor approvals and the kill switch. Sponsor-token auth; the agent API key is not accepted. Over MCP these tools register only in a separate…
 - [Writ Grants And Approvals API](https://apis.io/apis/withwrit-com/withwrit-com-grantsandapprovals-api/) — Human sponsor approvals and the kill switch. Sponsor-token auth; the agent API key is not accepted. Over MCP these tools register only in a separate…
 - [Writ Policy API](https://apis.io/apis/withwrit-com/withwrit-com-policy-api/) — Read and update the tenant's verb policy — the tenant default plus per-environment (dev, staging, prod) overrides. Policy mutation is admin-only; agent…
 - [Writ Principals API](https://apis.io/apis/withwrit-com/withwrit-com-principals-api/) — The tenant's identity directory — the teams, services, and agents API keys are issued to.
-- [Writ Audit Log API](https://apis.io/apis/withwrit-com/withwrit-com-audit-log-api/) — Receipts — reading, streaming, and verifying the tamper-evident chain.
 
 ### Published properties
 
@@ -102,7 +105,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Writ Agentic Access](https://apis.io/agentic-access/withwrit-com/withwrit-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
@@ -110,6 +113,7 @@ The data models the API reads and writes.
 - [Agent_sendAMessageToThePortalAgent_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-agent-send-amessage-to-the-portal-agent-response-200/)
 - [Enforcement_getTheLatestManifestAndDriftForARepo_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-enforcement-get-the-latest-manifest-and-drift-for-arepo-response-200/)
 - [GitHub App_listGitHubInstallationsForTheTenant_Response_200](https://apis.io/schemas/withwrit-com/withwrit-com-git-hub-app-list-git-hub-installations-for-the-tenant-response-200/)
+- [Request](https://apis.io/schemas/withwrit-com/withwrit-com-request/)
 - [V1AgentActionsActionIdApprovePostRequestBodyContentApplicationJsonSchemaParams](https://apis.io/schemas/withwrit-com/withwrit-com-v1-agent-actions-action-id-approve-post-request-body-content-application-json-schema-params/)
 - [V1ManifestsPostRequestBodyContentApplicationJsonSchemaManifest](https://apis.io/schemas/withwrit-com/withwrit-com-v1-manifests-post-request-body-content-application-json-schema-manifest/)
 
@@ -165,29 +169,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 69.7** — exemplar · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 65.6** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
-| Contract quality | 70.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 54.3 |
-| Developer ergonomics | 69.1 |
-| Access clarity | 59.1 |
+| Discoverability | 86.7 |
+| Contract quality | 73.1 |
+| Contract governance | 35.6 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 64.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 60.1** — agent-native
+**Agent readiness 58.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | documented (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | verified |
 | Agent Skills | documented (partial credit) |
